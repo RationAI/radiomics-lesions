@@ -1,0 +1,10 @@
+torch==2.14.0
+monai==1.6.2
+scikit-learn==1.10.0
+pandas==3.1.2
+scipy
+nibabel
+tabpfn==10.5.0
+tabicl==2.2.1
+huggingface-hub
+SimpleITK==2.6.0

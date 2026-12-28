@@ -1,0 +1,9 @@
+pydicom
+SimpleITK
+scikit-image
+scipy
+numpy
+nibabel
+matplotlib
+pandas
+openpyxl

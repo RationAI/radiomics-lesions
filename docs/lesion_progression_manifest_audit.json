@@ -1,0 +1,184 @@
+{
+  "patients": 92,
+  "lesions": 172,
+  "lesion_scan_records": 584,
+  "distinct_patient_image_files": 371,
+  "labels": {
+    "MTS": 290,
+    "KAVITA": 208,
+    "PSP": 18,
+    "PD": 36,
+    "PR": 8,
+    "SD": 24
+  },
+  "scan_types": {
+    "predop": 61,
+    "plan": 155,
+    "FU": 160,
+    "FU2": 92,
+    "FU3": 62,
+    "FU4": 28,
+    "FU5": 15,
+    "FU6": 11
+  },
+  "followup_labels": {
+    "KAVITA": 147,
+    "MTS": 137,
+    "PSP": 18,
+    "PD": 34,
+    "PR": 8,
+    "SD": 24
+  },
+  "lesions_per_patient": {
+    "3": 6,
+    "1": 56,
+    "2": 19,
+    "10": 1,
+    "7": 1,
+    "6": 3,
+    "4": 5,
+    "5": 1
+  },
+  "scans_per_lesion": {
+    "4": 34,
+    "1": 13,
+    "5": 15,
+    "3": 31,
+    "2": 57,
+    "8": 7,
+    "7": 7,
+    "6": 8
+  },
+  "patients_with_PD": 19,
+  "lesions_with_PD": 30,
+  "patients_with_PSP": 13,
+  "lesions_with_PSP": 14,
+  "single_scan_lesions": 13,
+  "missing_plan_lesions": 17,
+  "PD_lesions_with_a_prior_scan": 30,
+  "candidate_at_risk_next_observed_followup_pairs": 344,
+  "first_PD_next_observed_pairs": 28,
+  "spacing_mm_quantiles": {
+    "0": 0.23440000414848328,
+    "0.05": 0.244140625,
+    "0.25": 0.4444444477558136,
+    "0.5": 0.4444444477558136,
+    "0.75": 0.4444444477558136,
+    "0.95": 0.44921875,
+    "1": 1.0
+  },
+  "registered_mask_volume_mm3_quantiles": {
+    "0": 7.637860253024004,
+    "0.05": 27.478738611454176,
+    "0.25": 252.22497134411455,
+    "0.5": 1431.6546246409416,
+    "0.75": 6014.244304524856,
+    "0.95": 21674.655727110803,
+    "1": 101099.10788388379
+  },
+  "equivalent_sphere_diameter_mm_quantiles": {
+    "0": 2.44338007804128,
+    "0.05": 3.743973132872257,
+    "0.25": 7.839044918750883,
+    "0.5": 13.983413901637539,
+    "0.75": 22.56285995339472,
+    "0.95": 34.59270542019284,
+    "1": 57.79845555101906
+  },
+  "max_bbox_extent_mm_quantiles": {
+    "0": 2.6953125,
+    "0.05": 4.444444477558136,
+    "0.25": 10.222222298383713,
+    "0.5": 20.444444596767426,
+    "0.75": 31.555555790662766,
+    "0.95": 46.709129333496094,
+    "1": 94.6666673719883
+  },
+  "equivalent_diameter_lt_5mm": 70,
+  "equivalent_diameter_lt_10mm": 188,
+  "max_bbox_extent_gt_64mm": 4,
+  "crop_overlap_proxy": {
+    "32": {
+      "other_lesion_center_in_crop": 24,
+      "other_bbox_intersects_crop": 48,
+      "other_bbox_fully_inside": 16
+    },
+    "48": {
+      "other_lesion_center_in_crop": 42,
+      "other_bbox_intersects_crop": 76,
+      "other_bbox_fully_inside": 28
+    },
+    "64": {
+      "other_lesion_center_in_crop": 82,
+      "other_bbox_intersects_crop": 126,
+      "other_bbox_fully_inside": 62
+    },
+    "96": {
+      "other_lesion_center_in_crop": 174,
+      "other_bbox_intersects_crop": 208,
+      "other_bbox_fully_inside": 143
+    },
+    "128": {
+      "other_lesion_center_in_crop": 229,
+      "other_bbox_intersects_crop": 276,
+      "other_bbox_fully_inside": 202
+    },
+    "192": {
+      "other_lesion_center_in_crop": 310,
+      "other_bbox_intersects_crop": 314,
+      "other_bbox_fully_inside": 296
+    }
+  },
+  "label_transitions": {
+    "MTS -> KAVITA": 59,
+    "KAVITA -> KAVITA": 144,
+    "MTS -> MTS": 117,
+    "MTS -> PSP": 8,
+    "PSP -> PSP": 4,
+    "PSP -> MTS": 4,
+    "MTS -> PD": 19,
+    "KAVITA -> PSP": 5,
+    "PSP -> PR": 1,
+    "PR -> SD": 4,
+    "MTS -> SD": 7,
+    "SD -> PR": 2,
+    "KAVITA -> PD": 8,
+    "PD -> PD": 6,
+    "PSP -> KAVITA": 1,
+    "MTS -> PR": 5,
+    "PR -> PD": 3,
+    "SD -> SD": 12,
+    "PD -> KAVITA": 1,
+    "SD -> PSP": 1,
+    "PSP -> SD": 1
+  },
+  "patient_fields": [
+    "auxiliary_masks",
+    "grid_dimensions_px",
+    "lesions",
+    "patient_id",
+    "radiation",
+    "voxel_spacing_mm"
+  ],
+  "scan_fields": [
+    "bbox_voxel",
+    "foreground_voxel_count",
+    "image",
+    "label",
+    "mask",
+    "scan_number",
+    "scan_type",
+    "structure_type"
+  ],
+  "raw_dataset_root_exists": false,
+  "notes": [
+    "Volume/diameter estimates assume the scalar patient spacing represents isotropic registered voxels; NIfTI affine determinants and original acquisition spacing have not been checked.",
+    "Crop overlap uses manifest bounding boxes on a shared patient grid; it is a proxy, not a mask-voxel overlap calculation.",
+    "Counts are annotation records, not evidence of complete lesion ascertainment."
+  ],
+  "source_manifest": "manifest.json",
+  "source_manifest_sha256": "34f8727d9bfc03d2a6f98bb137a87f07cc95c4d583c37b25ec26625e4d8378e1",
+  "audit_date": "2026-09-30",
+  "crop_overlap_proxy_definition": "For each lesion-scan record, compare other annotated lesions in the exact same patient/image file against an axis-aligned cubic crop centered at (bbox_min + bbox_max_exclusive - 1)/2. Convert grid coordinates with the scalar patient spacing. Size keys are physical millimeters. Count records with at least one other bbox intersection, center, or complete bbox inclusion; this does not check actual mask voxels.",
+  "quantile_definition": "Sorted values at index round((N-1)*q), using Python round."
+}
